@@ -12,7 +12,7 @@ export const PROFILE = {
 } as const;
 
 export const RESUME_SUMMARY =
-  "Google Cloud (GCP) engineer with 3.5+ years at Tata Consultancy Services building and automating cloud infrastructure for enterprise healthcare platforms (Siemens Healthineers, GSK). Hands-on with GKE, Cloud Run, Compute Engine, Cloud SQL, BigQuery, Pub/Sub, IAM and VPC networking, provisioned as Infrastructure-as-Code with Terraform and shipped through Cloud Build / GitHub Actions CI/CD. Backed by strong full stack delivery in React.js, TypeScript, Java and Spring Boot.";
+  "Google Cloud Engineer with 3.5+ years of experience building cloud infrastructure, automating deployments, and supporting enterprise healthcare platforms at TCS. Skilled in GCP, Terraform, Kubernetes, CI/CD, and cloud-native services, with a strong full-stack foundation in React.js, JavaScript, Java, and Spring Boot.";
 
 export const EXPERIENCE = [
   {
@@ -26,7 +26,7 @@ export const EXPERIENCE = [
       "Built CI/CD pipelines with Cloud Build and GitHub Actions covering build, test, image push to Artifact Registry and gated deployments across dev/QA/prod projects.",
       "Managed data services on Cloud SQL and Oracle, plus reporting datasets in BigQuery, with Pub/Sub for event-driven service integration.",
       "Set up observability with Cloud Monitoring, Cloud Logging and alerting policies; handled production incidents, root-cause analysis and cost optimisation of GCP resources.",
-      "Delivered the application layer for the same platforms in React.js + TypeScript and Spring Boot REST APIs used by clinical and business teams.",
+      "Delivered the application layer for the same platforms in React.js + JavaScript and Spring Boot REST APIs used by clinical and business teams.",
     ],
   },
 ] as const;
@@ -52,7 +52,7 @@ export const SKILL_GROUPS = [
   },
   { label: "IaC & DevOps", items: ["Terraform", "Docker", "Kubernetes", "CI/CD", "GitHub Actions", "Helm"] },
   { label: "Backend", items: ["Java", "Spring Boot", "REST APIs", "Microservices"] },
-  { label: "Frontend", items: ["React.js", "TypeScript", "JavaScript", "HTML5", "CSS3"] },
+  { label: "Frontend", items: ["React.js", "JavaScript", "HTML5", "CSS3"] },
   { label: "Data", items: ["SQL", "Oracle", "PL/SQL", "BigQuery SQL"] },
   { label: "Practices", items: ["Agile / Scrum", "Cloud Cost Optimisation", "SRE Support", "Release Management"] },
 ] as const;

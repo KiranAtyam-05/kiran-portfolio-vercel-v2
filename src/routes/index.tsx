@@ -41,7 +41,7 @@ export const Route = createFileRoute("/")({
 });
 
 const cloudSkills = ["GKE", "Cloud Run", "Terraform", "Cloud Build", "Cloud SQL", "BigQuery", "Pub/Sub", "IAM"];
-const devSkills = ["React.js", "TypeScript", "Java", "Spring Boot", "REST APIs", "SQL"];
+const devSkills = ["React.js", "JavaScript", "Java", "Spring Boot", "REST APIs", "SQL"];
 
 const highlights = [
   "Tata Consultancy Services",
@@ -324,7 +324,7 @@ Enterprise healthcare, engineered on Google Cloud.
               "VPC / Networking","Cloud Build","Artifact Registry","Secret Manager",
               "Cloud Monitoring","Terraform","Docker","Kubernetes",
               "GitHub Actions","CI/CD","Java","Spring Boot",
-              "React.js","TypeScript","SQL","Oracle",
+              "React.js","JavaScript","SQL","Oracle",
             ].map((s) => (
               <div
                 key={s}
