@@ -1,13 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowLeft, Download, Github, Linkedin, Mail, Phone, Printer } from "lucide-react";
-import {
-  PROFILE,
-  RESUME_SUMMARY,
-  EXPERIENCE,
-  SKILL_GROUPS,
-  PROJECTS,
-} from "@/config/profile";
+import { PROFILE, RESUME_SUMMARY, EXPERIENCE, SKILL_GROUPS, PROJECTS } from "@/config/profile";
 import { RESUME_URL, RESUME_DOWNLOAD_NAME, RESUME_UPDATED } from "@/config/resume";
 import {
   getResumeDownloadCount,
@@ -86,13 +80,19 @@ function ResumePage() {
             <p className="mt-1 text-sm font-medium text-muted-foreground">{PROFILE.role}</p>
             <ul className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[12px] text-muted-foreground">
               <li>
-                <a className="inline-flex items-center gap-1.5 hover:text-foreground" href={`mailto:${PROFILE.email}`}>
+                <a
+                  className="inline-flex items-center gap-1.5 hover:text-foreground"
+                  href={`mailto:${PROFILE.email}`}
+                >
                   <Mail className="h-3.5 w-3.5 print:hidden" aria-hidden="true" />
                   {PROFILE.email}
                 </a>
               </li>
               <li>
-                <a className="inline-flex items-center gap-1.5 hover:text-foreground" href={PROFILE.phoneHref}>
+                <a
+                  className="inline-flex items-center gap-1.5 hover:text-foreground"
+                  href={PROFILE.phoneHref}
+                >
                   <Phone className="h-3.5 w-3.5 print:hidden" aria-hidden="true" />
                   {PROFILE.phone}
                 </a>

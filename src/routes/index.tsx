@@ -4,12 +4,17 @@ import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import kiranPortrait from "@/assets/kiran-portrait.asset.json";
 import kiranCloud from "@/assets/kiran-cloud.jpg";
 import kiranDev from "@/assets/kiran-dev.jpg";
-import { ArrowRight, Download, FileText, Github, Linkedin, Mail, Phone, Printer } from "lucide-react";
 import {
-  RESUME_URL,
-  RESUME_DOWNLOAD_NAME,
-  RESUME_UPDATED,
-} from "@/config/resume";
+  ArrowRight,
+  Download,
+  FileText,
+  Github,
+  Linkedin,
+  Mail,
+  Phone,
+  Printer,
+} from "lucide-react";
+import { RESUME_URL, RESUME_DOWNLOAD_NAME, RESUME_UPDATED } from "@/config/resume";
 import { PROFILE } from "@/config/profile";
 import { ResumePreviewDialog } from "@/components/ResumePreviewDialog";
 import {
@@ -40,7 +45,16 @@ export const Route = createFileRoute("/")({
   component: Portfolio,
 });
 
-const cloudSkills = ["GKE", "Cloud Run", "Terraform", "Cloud Build", "Cloud SQL", "BigQuery", "Pub/Sub", "IAM"];
+const cloudSkills = [
+  "GKE",
+  "Cloud Run",
+  "Terraform",
+  "Cloud Build",
+  "Cloud SQL",
+  "BigQuery",
+  "Pub/Sub",
+  "IAM",
+];
 const devSkills = ["React.js", "JavaScript", "Java", "Spring Boot", "REST APIs", "SQL"];
 
 const highlights = [
@@ -99,9 +113,15 @@ function Portfolio() {
           <span className="font-display text-sm font-semibold tracking-tight">Kiran Atyam</span>
         </div>
         <nav className="hidden items-center gap-8 text-xs font-medium text-muted-foreground md:flex">
-          <a href="#work" className="hover:text-foreground transition-colors">Work</a>
-          <a href="#skills" className="hover:text-foreground transition-colors">Skills</a>
-          <a href="#contact" className="hover:text-foreground transition-colors">Contact</a>
+          <a href="#work" className="hover:text-foreground transition-colors">
+            Work
+          </a>
+          <a href="#skills" className="hover:text-foreground transition-colors">
+            Skills
+          </a>
+          <a href="#contact" className="hover:text-foreground transition-colors">
+            Contact
+          </a>
         </nav>
         <span className="font-mono-tech text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
           v3.5 · 2026
@@ -147,7 +167,8 @@ function Portfolio() {
             engineer
           </h2>
           <p className="mt-4 max-w-[22ch] text-sm leading-relaxed text-[oklch(0.4_0.05_255)]">
-            Designing and automating GCP platforms — GKE, Cloud Run, Cloud SQL, VPC and IAM — as Terraform-managed Infrastructure-as-Code.
+            Designing and automating GCP platforms — GKE, Cloud Run, Cloud SQL, VPC and IAM — as
+            Terraform-managed Infrastructure-as-Code.
           </p>
           <div className="mt-6 flex flex-wrap gap-1.5">
             {cloudSkills.map((s) => (
@@ -193,7 +214,7 @@ function Portfolio() {
           <div className="mb-6 flex items-center gap-3 font-mono-tech text-[10px] uppercase tracking-[0.3em] text-muted-foreground">
             <span>GCP Cloud Engineer</span>
             <span className="h-px w-8 bg-border" />
-            <span>3.5 yrs</span>
+            <span>3.8+ years</span>
           </div>
 
           <div className="relative aspect-[3/4] w-[280px] overflow-hidden rounded-2xl shadow-[0_40px_80px_-30px_oklch(0.2_0.05_260/0.35)] ring-1 ring-black/5 md:w-[380px] lg:w-[440px]">
@@ -238,7 +259,8 @@ function Portfolio() {
             Kiran Atyam
           </h1>
           <p className="mt-2 max-w-md text-center text-sm text-muted-foreground">
-            Google Cloud engineer and full stack developer — GCP infrastructure, GKE and Terraform automation for enterprise healthcare platforms.
+            Google Cloud engineer and full stack developer — GCP infrastructure, GKE and Terraform
+            automation for enterprise healthcare platforms.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
@@ -247,7 +269,10 @@ function Portfolio() {
               className="group inline-flex items-center gap-2 rounded-full bg-foreground px-5 py-3 text-sm font-medium text-background shadow-[0_10px_30px_-12px_oklch(0.2_0.05_260/0.5)] transition-all hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-14px_oklch(0.2_0.05_260/0.55)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
               View Projects
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" aria-hidden="true" />
+              <ArrowRight
+                className="h-4 w-4 transition-transform group-hover:translate-x-0.5"
+                aria-hidden="true"
+              />
             </a>
             <a
               href={RESUME_URL}
@@ -256,7 +281,10 @@ function Portfolio() {
               aria-label="Download Kiran Atyam's resume as a PDF file"
               className="group inline-flex items-center gap-2 rounded-full border border-border bg-white px-5 py-3 text-sm font-medium transition-all hover:-translate-y-0.5 hover:border-foreground/40 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
             >
-              <Download className="h-4 w-4 transition-transform group-hover:translate-y-0.5" aria-hidden="true" />
+              <Download
+                className="h-4 w-4 transition-transform group-hover:translate-y-0.5"
+                aria-hidden="true"
+              />
               Download Resume
               <span className="font-mono-tech text-[10px] uppercase tracking-widest text-muted-foreground">
                 pdf
@@ -310,21 +338,42 @@ function Portfolio() {
               — selected work
             </span>
             <h3 className="mt-4 font-display text-3xl font-semibold tracking-tight md:text-4xl">
-Enterprise healthcare, engineered on Google Cloud.
+              Enterprise healthcare, engineered on Google Cloud.
             </h3>
             <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-              3.5 years at Tata Consultancy Services running production workloads on Google Cloud for Siemens Healthineers and GSK — Terraform-provisioned VPCs, GKE and Cloud Run services, Cloud SQL and BigQuery data flows, Cloud Build and GitHub Actions pipelines, with Cloud Monitoring on top.
+              3.5 years at Tata Consultancy Services running production workloads on Google Cloud
+              for Siemens Healthineers and GSK — Terraform-provisioned VPCs, GKE and Cloud Run
+              services, Cloud SQL and BigQuery data flows, Cloud Build and GitHub Actions pipelines,
+              with Cloud Monitoring on top.
             </p>
           </div>
 
           <div id="skills" className="grid grid-cols-2 gap-3 self-center">
             {[
-              "GKE","Cloud Run","Compute Engine","Cloud SQL",
-              "BigQuery","Pub/Sub","Cloud Storage","IAM",
-              "VPC / Networking","Cloud Build","Artifact Registry","Secret Manager",
-              "Cloud Monitoring","Terraform","Docker","Kubernetes",
-              "GitHub Actions","CI/CD","Java","Spring Boot",
-              "React.js","JavaScript","SQL","Oracle",
+              "GKE",
+              "Cloud Run",
+              "Compute Engine",
+              "Cloud SQL",
+              "BigQuery",
+              "Pub/Sub",
+              "Cloud Storage",
+              "IAM",
+              "VPC / Networking",
+              "Cloud Build",
+              "Artifact Registry",
+              "Secret Manager",
+              "Cloud Monitoring",
+              "Terraform",
+              "Docker",
+              "Kubernetes",
+              "GitHub Actions",
+              "CI/CD",
+              "Java",
+              "Spring Boot",
+              "React.js",
+              "JavaScript",
+              "SQL",
+              "Oracle",
             ].map((s) => (
               <div
                 key={s}
@@ -346,7 +395,8 @@ Enterprise healthcare, engineered on Google Cloud.
             Let&apos;s build something together.
           </h3>
           <p className="mt-4 max-w-md text-sm leading-relaxed text-muted-foreground">
-            Open to Google Cloud / DevOps and full stack engineering roles. The fastest way to reach me is email.
+            Open to Google Cloud / DevOps and full stack engineering roles. The fastest way to reach
+            me is email.
           </p>
 
           <div className="mt-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -354,7 +404,12 @@ Enterprise healthcare, engineered on Google Cloud.
               { icon: Mail, label: "Email", value: PROFILE.email, href: `mailto:${PROFILE.email}` },
               { icon: Phone, label: "Phone", value: PROFILE.phone, href: PROFILE.phoneHref },
               { icon: Github, label: "GitHub", value: PROFILE.githubLabel, href: PROFILE.github },
-              { icon: Linkedin, label: "LinkedIn", value: PROFILE.linkedinLabel, href: PROFILE.linkedin },
+              {
+                icon: Linkedin,
+                label: "LinkedIn",
+                value: PROFILE.linkedinLabel,
+                href: PROFILE.linkedin,
+              },
             ].map(({ icon: Icon, label, value, href }) => {
               const external = href.startsWith("http");
               return (
@@ -365,7 +420,10 @@ Enterprise healthcare, engineered on Google Cloud.
                   aria-label={`${label}: ${value}`}
                   className="group flex items-start gap-3 rounded-xl border border-border bg-white px-4 py-4 transition-all hover:-translate-y-0.5 hover:border-foreground/30 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
                 >
-                  <Icon className="mt-0.5 h-4 w-4 text-muted-foreground transition-colors group-hover:text-foreground" aria-hidden="true" />
+                  <Icon
+                    className="mt-0.5 h-4 w-4 text-muted-foreground transition-colors group-hover:text-foreground"
+                    aria-hidden="true"
+                  />
                   <span className="min-w-0">
                     <span className="block font-mono-tech text-[10px] uppercase tracking-[0.2em] text-muted-foreground">
                       {label}

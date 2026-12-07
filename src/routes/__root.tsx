@@ -34,7 +34,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
   useEffect(() => {
@@ -78,10 +78,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Kiran Atyam — Full Stack Developer & Cloud Engineer" },
-      { name: "description", content: "Portfolio of Kiran Atyam — Full Stack Software Developer specializing in React, Java, Spring Boot and cloud infrastructure with GCP, Terraform and Kubernetes." },
+      {
+        name: "description",
+        content:
+          "Portfolio of Kiran Atyam — Full Stack Software Developer specializing in React, Java, Spring Boot and cloud infrastructure with GCP, Terraform and Kubernetes.",
+      },
       { name: "author", content: "Kiran Atyam" },
       { property: "og:title", content: "Kiran Atyam — Full Stack Developer & Cloud Engineer" },
-      { property: "og:description", content: "3.5+ years building enterprise healthcare applications and scalable cloud infrastructure." },
+      {
+        property: "og:description",
+        content:
+          "3.5+ years building enterprise healthcare applications and scalable cloud infrastructure.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -90,7 +98,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,

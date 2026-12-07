@@ -1,4 +1,4 @@
-export const PROFILE = {
+﻿export const PROFILE = {
   name: "Kiran Atyam",
   role: "Google Cloud (GCP) Engineer & Full Stack Developer",
   email: "atyamkiran057@gmail.com",
@@ -10,10 +10,8 @@ export const PROFILE = {
   linkedinLabel: "linkedin.com/in/kiran-atyam-70ba77205",
   location: "India",
 } as const;
-
 export const RESUME_SUMMARY =
   "Google Cloud Engineer with 3.5+ years of experience building cloud infrastructure, automating deployments, and supporting enterprise healthcare platforms at TCS. Skilled in GCP, Terraform, Kubernetes, CI/CD, and cloud-native services, with a strong full-stack foundation in React.js, JavaScript, Java, and Spring Boot.";
-
 export const EXPERIENCE = [
   {
     company: "Tata Consultancy Services",
@@ -30,7 +28,6 @@ export const EXPERIENCE = [
     ],
   },
 ] as const;
-
 export const SKILL_GROUPS = [
   {
     label: "Google Cloud",
@@ -50,13 +47,18 @@ export const SKILL_GROUPS = [
       "Secret Manager",
     ],
   },
-  { label: "IaC & DevOps", items: ["Terraform", "Docker", "Kubernetes", "CI/CD", "GitHub Actions", "Helm"] },
+  {
+    label: "IaC & DevOps",
+    items: ["Terraform", "Docker", "Kubernetes", "CI/CD", "GitHub Actions", "Helm"],
+  },
   { label: "Backend", items: ["Java", "Spring Boot", "REST APIs", "Microservices"] },
   { label: "Frontend", items: ["React.js", "JavaScript", "HTML5", "CSS3"] },
   { label: "Data", items: ["SQL", "Oracle", "PL/SQL", "BigQuery SQL"] },
-  { label: "Practices", items: ["Agile / Scrum", "Cloud Cost Optimisation", "SRE Support", "Release Management"] },
+  {
+    label: "Practices",
+    items: ["Agile / Scrum", "Cloud Cost Optimisation", "SRE Support", "Release Management"],
+  },
 ] as const;
-
 export const PROJECTS = [
   {
     name: "GCP Infrastructure Automation (Terraform)",
